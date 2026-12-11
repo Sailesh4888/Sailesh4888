@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hey, I'm Sailesh 👋
 
-<!--
-**Sailesh4888/Sailesh4888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance by training (CFA, 15 years in valuations and M&A), builder by obsession.  
+I test AI tools the way F1 teams test tyres: lots of laps, small gains.
 
-Here are some ideas to get you started:
+🛠️ Building with: Claude Code · Cursor · Replit · v0 · Supabase · Netlify · Ollama  
+🚧 Now building: a course platform for the M&A elective I teach at SSSIHL  
+🧪 300+ AI tools tested, the useful ones stay  
+🏃 Off-keyboard: half marathons, karting, vegan food hunts, 40 countries before 40
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 [sailesh.co.in](https://www.sailesh.co.in) · [X @SaileshSridhar](https://x.com/SaileshSridhar) · [LinkedIn](https://www.linkedin.com/in/sailesh-sridhar-cfa)
+
+
+
+
+
+
